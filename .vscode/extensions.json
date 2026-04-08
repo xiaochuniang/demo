@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "vue.volar",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "GitHub.copilot",
+    "GitHub.copilot-chat",
+    "bmewburn.vscode-intelephense-client",
+    "xdebug.php-debug",
+    "vitest.explorer"
+  ]
+}
